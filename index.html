@@ -48,7 +48,7 @@
   .case{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px;margin-bottom:28px}
   .case .media{align-self:start;aspect-ratio:4/5;border-radius:12px;background:#0b1214;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#9fd3c7;font-size:14px;text-align:center}
   .case .media img{width:100%;height:100%;object-fit:contain;display:block}
-  .case .media.metric-panel{aspect-ratio:4/3;background:var(--deep);padding:24px;color:#cfe3df}
+  .case .media.metric-panel{aspect-ratio:4/3;min-height:260px;background:var(--deep);padding:24px;color:#cfe3df}
   .metric-panel strong{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(32px,5vw,54px);line-height:1.1;color:#7fe0cc;margin-bottom:12px}
   .metric-panel span{display:block;font-size:15px;line-height:1.5;max-width:240px;margin:auto}
   .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
@@ -79,6 +79,11 @@
     .stats{grid-template-columns:repeat(2,1fr)}
     .case,.about{grid-template-columns:1fr;padding:24px}
     .case .media{aspect-ratio:16/10}
+    .case .media.metric-panel{aspect-ratio:auto}
+  }
+  @media (max-width:420px){
+    .stat{padding:14px}
+    .stat b{font-size:clamp(24px,7vw,30px)}
   }
 </style>
 </head>
